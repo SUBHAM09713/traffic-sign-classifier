@@ -12,7 +12,7 @@
 
 ## Data
 
-[GTSRB](https://benchmark.ini.rub.de/gtsrb_news.html) (German Traffic Sign Recognition Benchmark, Stallkamp et al., 2012), downloaded with `torchvision.datasets.GTSRB`: 26,640 training and 12,630 test photos of 43 sign types, resized to 48×48.
+[GTSRB](https://pytorch.org/vision/stable/generated/torchvision.datasets.GTSRB.html) (German Traffic Sign Recognition Benchmark, Stallkamp et al., 2012), downloaded with `torchvision.datasets.GTSRB`: 26,640 training and 12,630 test photos of 43 sign types, resized to 48×48.
 
 ![classes](assets/classes.png)
 
