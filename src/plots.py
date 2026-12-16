@@ -34,7 +34,8 @@ def make_all(root, x_train=None, y_train=None, counts=None):
     if counts is not None:
         fig, ax = plt.subplots(figsize=(10, 2.8), dpi=120)
         ax.bar(range(43), counts, color="#36a"); ax.set(xlabel="class", ylabel="training images", xlim=(-1, 43))
-        ax.set_title("Class imbalance: the most common class has ~10x the images of the rarest", fontsize=9)
+        ax.set_title(f"Class imbalance: {counts.max():,} training images for the most common class, "
+                     f"{counts.min():,} for the rarest ({counts.max() / counts.min():.0f}x)", fontsize=9)
         fig.tight_layout(); fig.savefig(a / "class_counts.png"); plt.close(fig)
 
     mk = np.load(res / "mistakes.npz")
