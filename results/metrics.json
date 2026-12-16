@@ -1,0 +1,130 @@
+{
+  "device": "cuda",
+  "epochs": 15,
+  "n_train": 22650,
+  "n_val": 3990,
+  "n_test": 12630,
+  "params": 293003,
+  "models": {
+    "plain": {
+      "val_acc_track_split": 0.9857,
+      "test_acc": 0.9874,
+      "test_macro_f1": 0.984,
+      "worst_class_f1": 0.8608,
+      "seconds": 117.7
+    },
+    "augmented": {
+      "val_acc_track_split": 0.9895,
+      "test_acc": 0.9908,
+      "test_macro_f1": 0.9853,
+      "worst_class_f1": 0.8837,
+      "seconds": 119.2
+    },
+    "augmented_balanced": {
+      "val_acc_track_split": 0.991,
+      "test_acc": 0.9902,
+      "test_macro_f1": 0.9844,
+      "worst_class_f1": 0.8796,
+      "seconds": 122.4
+    }
+  },
+  "best_by_validation": "augmented_balanced",
+  "leakage_check": {
+    "random_split_val_acc": 0.9997,
+    "track_split_val_acc": 0.9895,
+    "test_acc_same_recipe": 0.9908
+  },
+  "robustness_test_acc": {
+    "dark": 0.9804,
+    "blur": 0.9861,
+    "noise": 0.7591
+  },
+  "top_confusions": [
+    [
+      "Bumpy road",
+      "Road work",
+      24
+    ],
+    [
+      "Ahead only",
+      "Roundabout",
+      10
+    ],
+    [
+      "General caution",
+      "Double curve",
+      7
+    ],
+    [
+      "Wild animals crossing",
+      "Dangerous curve right",
+      6
+    ],
+    [
+      "Priority road",
+      "No vehicles",
+      6
+    ],
+    [
+      "Priority road",
+      "End of all limits",
+      5
+    ],
+    [
+      "Double curve",
+      "Wild animals crossing",
+      4
+    ],
+    [
+      "Road work",
+      "Roundabout",
+      4
+    ]
+  ],
+  "worst_classes": [
+    {
+      "class": "Bumpy road",
+      "f1": 0.8796,
+      "train_images": 210
+    },
+    {
+      "class": "Roundabout",
+      "f1": 0.8844,
+      "train_images": 150
+    },
+    {
+      "class": "Double curve",
+      "f1": 0.9399,
+      "train_images": 210
+    },
+    {
+      "class": "Dangerous curve right",
+      "f1": 0.9474,
+      "train_images": 180
+    },
+    {
+      "class": "End of all limits",
+      "f1": 0.96,
+      "train_images": 120
+    },
+    {
+      "class": "Road work",
+      "f1": 0.9663,
+      "train_images": 840
+    },
+    {
+      "class": "General caution",
+      "f1": 0.9777,
+      "train_images": 690
+    },
+    {
+      "class": "Go straight or right",
+      "f1": 0.9796,
+      "train_images": 240
+    }
+  ],
+  "train_class_counts": {
+    "min": 90,
+    "max": 1260
+  }
+}
